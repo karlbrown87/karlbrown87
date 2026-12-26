@@ -103,7 +103,7 @@ Threat exposure console: finds persistence mechanisms on Windows, Linux and macO
 
 ### 🛡️ Wächter
 
-Brute-force and port-scan protection for Linux servers, with a web console: live threat map, automatic bans, firewall and ModSecurity management.
+Brute-force and port-scan protection for Linux servers, with a web console: live threat map, automatic bans, firewall and ModSecurity management, and **WHMCS integration** for hosting providers.
 
 <img src="assets/waechter-threat-map.png" width="100%" alt="Wächter threat map (source IPs blurred)">
 
@@ -111,6 +111,19 @@ Brute-force and port-scan protection for Linux servers, with a web console: live
 <tr>
 <td width="50%"><img src="assets/waechter-dashboard.png" alt="Wächter dashboard (source IPs blurred)"></td>
 <td width="50%"><img src="assets/waechter-activity.png" alt="Wächter activity feed (test addresses)"></td>
+</tr>
+</table>
+
+#### 🔌 WHMCS integration
+
+A WHMCS addon puts the firewall inside the hosting client area: customers open it from their service page, see the attacks blocked on their instance, unban addresses and manage their own allowlist, without access to the server. Requests from WHMCS to the instance are signed, and admins switch between monitor and enforce mode from the WHMCS admin area.
+
+<img src="assets/waechter-whmcs-panel.png" width="100%" alt="Firewall panel on the WHMCS service page">
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/waechter-whmcs-service.png" alt="WHMCS service page with the Firewall menu entry"><br><sub>Service page in WHMCS</sub></td>
+<td width="50%" align="center"><img src="assets/waechter-whmcs-bans.png" alt="Wächter bans inside the WHMCS client area (addresses blurred)"><br><sub>Wächter inside the client area</sub></td>
 </tr>
 </table>
 
