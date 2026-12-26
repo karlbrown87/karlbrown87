@@ -105,11 +105,28 @@ A secure evidence room for audits: the company and its auditors work on one requ
 
 <sub>Screenshots use demo data.</sub>
 
-### 🧰 Also building
+### 🎧 Support desk
 
-**Support desk**: help desk with SLAs, knowledge base and an AI assistant, in Go + React.
+A help desk with SLAs, knowledge base and an AI assistant, in Go + React.
 
 <img src="assets/support-desk.png" width="100%" alt="Support desk ticket view (demo data)">
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/desk-manager-dashboard.png" alt="Support desk: Manager overview"><br><sub>Manager overview</sub></td>
+<td width="50%" align="center"><img src="assets/desk-agent-queue.png" alt="Support desk: Ticket queue"><br><sub>Ticket queue</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/desk-agent-ticket-suggested.png" alt="Support desk: AI suggested reply"><br><sub>AI suggested reply</sub></td>
+<td width="50%" align="center"><img src="assets/desk-admin-rule-editor.png" alt="Support desk: Automation rules"><br><sub>Automation rules</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/desk-customer-ticket-thread.png" alt="Support desk: Customer portal"><br><sub>Customer portal</sub></td>
+<td width="50%" align="center"><img src="assets/desk-agent-home.png" alt="Support desk: Agent home"><br><sub>Agent home</sub></td>
+</tr>
+</table>
+
+<sub>Screenshots use demo data.</sub>
 
 
 ## Toolbox
