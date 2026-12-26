@@ -71,13 +71,27 @@ Brute-force and port-scan protection for Linux servers, with a web console: live
 </tr>
 </table>
 
+### 🗄️ TrustVault
+
+A secure evidence room for audits: the company and its auditors work on one request list, with mandatory 2FA, files encrypted at rest and a hash-chained audit trail. 18 frameworks built in, including SOC 2 and ISO 27001.
+
+<img src="assets/trustvault-overview.png" width="100%" alt="TrustVault audit overview (demo data)">
+
+<table>
+<tr>
+<td width="50%"><img src="assets/trustvault-clients.png" alt="TrustVault client portfolio (demo data)"></td>
+<td width="50%"><img src="assets/trustvault-frameworks.png" alt="TrustVault framework library"></td>
+</tr>
+</table>
+
+<sub>Screenshots use demo data.</sub>
+
 ### 🧰 Also building
 
 **Support desk**: help desk with SLAs, knowledge base and an AI assistant, in Go + React.
 
 <img src="assets/support-desk.png" width="100%" alt="Support desk ticket view (demo data)">
 
-- **TrustVault**: evidence room for SOC 2 and other compliance frameworks
 
 ## Toolbox
 
