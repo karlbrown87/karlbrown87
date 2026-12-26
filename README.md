@@ -58,13 +58,25 @@ Threat exposure console: finds persistence mechanisms on Windows, Linux and macO
 
 **Federation Service** manages many UTMStack instances from one place, built for multi-tenant and MSSP operations. My latest work on it: a ready-to-deploy SaaS template (FS v2.11.11) that forces a password change on first login, rolled out across our virtualization nodes.
 
+### 🛡️ Wächter
+
+Brute-force and port-scan protection for Linux servers, with a web console: live threat map, automatic bans, firewall and ModSecurity management.
+
+<img src="assets/waechter-threat-map.png" width="100%" alt="Wächter threat map (source IPs blurred)">
+
+<table>
+<tr>
+<td width="50%"><img src="assets/waechter-dashboard.png" alt="Wächter dashboard (source IPs blurred)"></td>
+<td width="50%"><img src="assets/waechter-activity.png" alt="Wächter activity feed (test addresses)"></td>
+</tr>
+</table>
+
 ### 🧰 Also building
 
 **Support desk**: help desk with SLAs, knowledge base and an AI assistant, in Go + React.
 
 <img src="assets/support-desk.png" width="100%" alt="Support desk ticket view (demo data)">
 
-- **Wächter**: brute-force and port-scan protection for Linux servers, with a web console
 - **TrustVault**: evidence room for SOC 2 and other compliance frameworks
 
 ## Toolbox
