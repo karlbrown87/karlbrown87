@@ -1,86 +1,105 @@
 <div align="center">
-  <a href="https://github.com/karlbrown87" target="_blank">
-    <img src="https://images8.alphacoders.com/115/thumb-1920-1156488.png" alt="Developer Banner" style="width:100%; max-width:800px;">
-  </a>
-  <br>
+
+<img src="assets/banner.svg" width="100%" alt="Carlos Guzmán - security and infrastructure engineering">
+
+<br><br>
+
+<a href="https://10sfirewall.com"><img src="https://img.shields.io/badge/10s_Firewall-10sfirewall.com-0891b2?style=for-the-badge" alt="10s Firewall"></a>
+<a href="https://persistencex.com"><img src="https://img.shields.io/badge/PersistenceX-persistencex.com-2563eb?style=for-the-badge" alt="PersistenceX"></a>
+<a href="https://github.com/utmstack/UTMStack"><img src="https://img.shields.io/badge/UTMStack-SIEM_%2F_XDR-111827?style=for-the-badge&logo=github" alt="UTMStack"></a>
+<a href="https://ee.linkedin.com/in/carlos-guzm%C3%A1n-7353a79b"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+
 </div>
 
-# Hi there, I'm Carlos 👋
+## About
 
-I'm a passionate and dedicated software developer with a flair for creating dynamic, efficient, and innovative solutions. Welcome to my special repository where creativity meets code!
+I build and run security products and the infrastructure under them: SIEM/XDR, network firewalls, exposure scanning, and fleets of Linux and Proxmox servers.
 
----
+- 🛡️ Working on **10s Firewall**, **PersistenceX** and **UTMStack**
+- ⚙️ New products in **Go + React**, on **Debian** and **Proxmox VE**
+- 🔍 Interested in hardening, vulnerability research and responsible disclosure
 
-## About Me
+## Featured projects
 
-- 🔭 I’m currently working on **exciting projects** in web and software development.
-- 🌱 I’m continually learning new technologies and refining my skills.
-- 🤝 I’m open to collaborating on innovative and challenging projects.
-- 💬 Ask me about **JavaScript, Python, or any cutting-edge tech stack!**
-- ⚡ Fun Fact: I love coding, coffee, and solving complex puzzles.
+### 🔥 10s Firewall &nbsp;<sub>open beta</sub>
 
----
+A Debian 13 based network firewall with its own web console: multi-WAN, zones, VPN, protection and threat views, installed from an ISO. The latest release adds **post-quantum ready** cryptography. Owned by PersistenceX.
 
-## Skills & Technologies
+<a href="https://10sfirewall.com"><img src="assets/10s-firewall.png" width="100%" alt="10s Firewall console"></a>
+
+**→ [10sfirewall.com](https://10sfirewall.com)**
+
+### 🎯 PersistenceX Scan
+
+Network and web application vulnerability scanning for service providers: distributed sensors inside customer networks, each on its own encrypted WireGuard tunnel, findings ranked by CVSS, KEV and EPSS, and technical and executive reports.
+
+<img src="assets/px-scan-results.png" width="100%" alt="PersistenceX Scan results for scanme.nmap.org">
+
+<img src="assets/px-scan-sensors.png" width="100%" alt="PersistenceX Scan remote sensors (example names)">
+
+**→ [persistencex.com](https://persistencex.com)**
+
+### 🕵️ PersistenceX SOC
+
+Threat exposure console: finds persistence mechanisms on Windows, Linux and macOS and maps them to MITRE ATT&CK.
+
+<table>
+<tr>
+<td width="50%"><img src="assets/persistencex-dashboard.png" alt="PersistenceX dashboard (demo data)"></td>
+<td width="50%"><img src="assets/persistencex-findings.png" alt="PersistenceX findings (demo data)"></td>
+</tr>
+</table>
+
+<sub>Screenshots use demo data.</sub>
+
+### 🧱 UTMStack & Federation Service
+
+[**UTMStack**](https://github.com/utmstack/UTMStack) is an open source SIEM, SOAR and compliance platform with real-time correlation and threat intelligence.
+
+**Federation Service** manages many UTMStack instances from one place, built for multi-tenant and MSSP operations. My latest work on it: a ready-to-deploy SaaS template (FS v2.11.11) that forces a password change on first login, rolled out across our virtualization nodes.
+
+### 🧰 Also building
+
+**Support desk**: help desk with SLAs, knowledge base and an AI assistant, in Go + React.
+
+<img src="assets/support-desk.png" width="100%" alt="Support desk ticket view (demo data)">
+
+- **Wächter**: brute-force and port-scan protection for Linux servers, with a web console
+- **TrustVault**: evidence room for SOC 2 and other compliance frameworks
+
+## Toolbox
 
 <div align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000" alt="JavaScript">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=fff" alt="Python">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=fff" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=fff" alt="CSS3">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=fff" alt="Node.js">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=fff" alt="C++">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=fff" alt="Docker">
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/JavaScript-b59f00?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white" alt="Linux">
+<img src="https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white" alt="Debian">
+<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" alt="Proxmox">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white" alt="OpenSearch">
+<img src="https://img.shields.io/badge/WireGuard-88171A?style=flat-square&logo=wireguard&logoColor=white" alt="WireGuard">
+<img src="https://img.shields.io/badge/Ansible-1a1a1a?style=flat-square&logo=ansible&logoColor=white" alt="Ansible">
 </div>
 
----
+## Open source
 
-## Projects
-
-Here are a few projects that highlight my skills and passion for development:
-
-- **[UTMStack](https://github.com/utmstack/UTMStack)**  
-  Enterprise-ready SIEM and XDR powered by Real-Time correlation and Threat Intelligence.
-- **[UTMStackFSInstaller](https://github.com/karlbrown87/UTMStackFSInstaller)**  
-  Federated Multi-tenancy for UTMStack Instance.
-- **[CronDataInstaller](https://github.com/karlbrown87/CronDataInstaller)**  
-  CronData Monitoring Tools.
-- **[TunnelVPN](https://github.com/karlbrown87/TunnelVPN)**  
-  This project includes scripts to set up a VPN server and configure clients to connect to the server.
-- **[PostgresSQL+PgAgent+Docker](https://github.com/karlbrown87/PostgreSQL-PgAgent)**  
-  This repository is to allow you to run the PostgreSQL database together with pgAgent in one container. PgAgent gives you the ability to run recurring jobs inside the database.
-  
-For more details, check out my [GitHub repositories](https://github.com/karlbrown87?tab=repositories).
-
----
-
-## GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/karlbrown87" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api?username=karlbrown87&show_icons=true&theme=radical" alt="GitHub Stats">
-  </a>
-  <a href="https://github.com/karlbrown87" target="_blank">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karlbrown87&layout=compact&theme=radical" alt="Top Languages">
-  </a>
-</div>
-
----
-
-## Connect with Me
-
-<div align="center">
-  <a href="https://ee.linkedin.com/in/carlos-guzm%C3%A1n-7353a79b" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="https://utmstack.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio">
-  </a>
-</div>
-
----
-
-<div align="center">
-  <em>Thank you for visiting my profile! Let's create something amazing together.</em>
-</div>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3 align="center">🔐 TunnelVPN</h3>
+<p align="center">Scripts that set up a VPN server and configure its clients in a few steps.</p>
+<p align="center"><img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell"> <img src="https://img.shields.io/badge/VPN-0f766e?style=flat-square&logo=openvpn&logoColor=white" alt="VPN"></p>
+<p align="center"><a href="https://github.com/karlbrown87/TunnelVPN"><img src="https://img.shields.io/badge/View_repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View TunnelVPN on GitHub"></a></p>
+</td>
+<td width="50%" valign="top">
+<h3 align="center">🐘 PostgreSQL + pgAgent</h3>
+<p align="center">PostgreSQL and pgAgent in one container, for recurring jobs inside the database.</p>
+<p align="center"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"></p>
+<p align="center"><a href="https://github.com/karlbrown87/PostgreSQL-PgAgent"><img src="https://img.shields.io/badge/View_repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View PostgreSQL-PgAgent on GitHub"></a></p>
+</td>
+</tr>
+</table>
