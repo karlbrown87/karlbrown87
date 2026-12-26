@@ -75,7 +75,31 @@ Threat exposure console: finds persistence mechanisms on Windows, Linux and macO
 
 [**UTMStack**](https://github.com/utmstack/UTMStack) is an open source SIEM, SOAR and compliance platform with real-time correlation and threat intelligence.
 
+<img src="assets/utmstack-siem-02-live-operations.jpg" width="100%" alt="UTMStack live operations (demo data)">
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/utmstack-siem-01-overview.jpg" alt="UTMStack: Overview"><br><sub>Overview</sub></td>
+<td width="50%" align="center"><img src="assets/utmstack-siem-03-alerts.jpg" alt="UTMStack: Alerts"><br><sub>Alerts</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/utmstack-siem-05-adversary-view.jpg" alt="UTMStack: Adversary view"><br><sub>Adversary view</sub></td>
+<td width="50%" align="center"><img src="assets/utmstack-siem-10-compliance.jpg" alt="UTMStack: Compliance"><br><sub>Compliance</sub></td>
+</tr>
+</table>
+
 **Federation Service** manages many UTMStack instances from one place, built for multi-tenant and MSSP operations. My latest work on it: a ready-to-deploy SaaS template (FS v2.11.11) that forces a password change on first login, rolled out across our virtualization nodes.
+
+<img src="assets/federation-fs-01-instances.png" width="100%" alt="Federation Service instances console (demo instances)">
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/federation-fs-02-v11-overview.png" alt="Federation Service: Instance overview"><br><sub>Instance overview</sub></td>
+<td width="50%" align="center"><img src="assets/federation-fs-05-v12-selector.png" alt="Federation Service: Switching instances"><br><sub>Switching instances</sub></td>
+</tr>
+</table>
+
+<sub>Screenshots use demo data.</sub>
 
 ### 🛡️ Wächter
 
