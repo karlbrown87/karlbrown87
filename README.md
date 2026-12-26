@@ -27,6 +27,25 @@ A Debian 13 based network firewall with its own web console: multi-WAN, zones, V
 
 <a href="https://10sfirewall.com"><img src="assets/10s-firewall.png" width="100%" alt="10s Firewall console"></a>
 
+<img src="assets/10s-threatmap.webp" width="100%" alt="10s Firewall live attack map (demo data)">
+
+<table>
+<tr>
+<td width="50%" align="center"><img src="assets/10s-dashboard.webp" alt="10s Firewall: Overview"><br><sub>Overview</sub></td>
+<td width="50%" align="center"><img src="assets/10s-diagrams.webp" alt="10s Firewall: Firewall diagrams"><br><sub>Firewall diagrams</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/10s-dnat.webp" alt="10s Firewall: Port forwarding"><br><sub>Port forwarding</sub></td>
+<td width="50%" align="center"><img src="assets/10s-bans.webp" alt="10s Firewall: Bans and allow-list"><br><sub>Bans and allow-list</sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="assets/10s-geo.webp" alt="10s Firewall: Geo-blocking"><br><sub>Geo-blocking</sub></td>
+<td width="50%" align="center"><img src="assets/10s-vpn.webp" alt="10s Firewall: VPN"><br><sub>VPN</sub></td>
+</tr>
+</table>
+
+<sub>Screenshots use demo data.</sub>
+
 **→ [10sfirewall.com](https://10sfirewall.com)**
 
 ### 🎯 PersistenceX Scan
