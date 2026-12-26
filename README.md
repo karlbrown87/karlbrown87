@@ -2,22 +2,26 @@
 
 <img src="assets/banner.svg" width="100%" alt="Carlos Guzmán - security and infrastructure engineering">
 
-<br><br>
-
-<a href="https://10sfirewall.com"><img src="https://img.shields.io/badge/10s_Firewall-10sfirewall.com-0891b2?style=for-the-badge" alt="10s Firewall"></a>
-<a href="https://persistencex.com"><img src="https://img.shields.io/badge/PersistenceX-persistencex.com-2563eb?style=for-the-badge" alt="PersistenceX"></a>
-<a href="https://github.com/utmstack/UTMStack"><img src="https://img.shields.io/badge/UTMStack-SIEM_%2F_XDR-111827?style=for-the-badge&logo=github" alt="UTMStack"></a>
-<a href="https://ee.linkedin.com/in/carlos-guzm%C3%A1n-7353a79b"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+<p>
+<a href="https://10sfirewall.com"><img src="https://img.shields.io/badge/10s_Firewall-0891b2?style=for-the-badge" alt="10s Firewall"></a>
+<a href="https://persistencex.com"><img src="https://img.shields.io/badge/PersistenceX-2563eb?style=for-the-badge" alt="PersistenceX"></a>
+<a href="https://github.com/utmstack/UTMStack"><img src="https://img.shields.io/badge/UTMStack-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="UTMStack"></a>
+<a href="https://ee.linkedin.com/in/carlos-guzm%C3%A1n-7353a79b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+</p>
 
 </div>
 
 ## About
 
-I build and run security products and the infrastructure under them: SIEM/XDR, network firewalls, exposure scanning, and fleets of Linux and Proxmox servers.
+I build and run security products, and the infrastructure under them.
 
-- 🛡️ Working on **10s Firewall**, **PersistenceX** and **UTMStack**
-- ⚙️ New products in **Go + React**, on **Debian** and **Proxmox VE**
-- 🔍 Interested in hardening, vulnerability research and responsible disclosure
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><h3>🛡️<br>Security products</h3><p>SIEM/XDR, network firewalls and exposure scanning: <b>UTMStack</b>, <b>10s Firewall</b> and <b>PersistenceX</b>.</p></td>
+<td width="33%" align="center" valign="top"><h3>⚙️<br>Infrastructure</h3><p>Fleets of <b>Linux</b> and <b>Proxmox VE</b> servers. New products in <b>Go + React</b> on <b>Debian</b>.</p></td>
+<td width="33%" align="center" valign="top"><h3>🔍<br>Research</h3><p>Hardening, vulnerability research and responsible disclosure.</p></td>
+</tr>
+</table>
 
 ## Featured projects
 

@@ -1,18 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-label="Carlos Guzman - security and infrastructure engineering">
 <defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1c"/><stop offset="1" stop-color="#0d2233"/></linearGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset="0.6" stop-color="#0b1b2e"/><stop offset="1" stop-color="#0c3143"/></linearGradient>
 <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient>
-<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045"/></pattern>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.22"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
 </defs>
-<rect width="1280" height="340" rx="16" fill="url(#bg)"/><rect width="1280" height="340" rx="16" fill="url(#grid)"/>
-<g stroke="url(#ac)" stroke-width="1.5" fill="none" opacity="0.55">
-<path d="M930 90L1040 60L1130 130L1210 90M1040 60L1010 180L1130 130L1160 250L1010 180L920 260L1160 250M920 260L930 90L1010 180"/>
-</g>
-<g fill="#22d3ee"><circle cx="930" cy="90" r="6"/><circle cx="1040" cy="60" r="8"/><circle cx="1210" cy="90" r="5"/><circle cx="1010" cy="180" r="10"/><circle cx="920" cy="260" r="6"/><circle cx="1160" cy="250" r="7"/>
-<circle cx="1130" cy="130" r="8"><animate attributeName="opacity" values="1;0.25;1" dur="3s" repeatCount="indefinite"/></circle></g>
+<rect width="1280" height="340" rx="18" fill="url(#bg)"/><rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+<circle cx="1070" cy="150" r="230" fill="url(#glow)"/>
+<path d="M930 80L1030 48M1030 48L1150 92M1150 92L1225 56M930 80L985 170M1030 48L985 170M1030 48L1100 185M1150 92L1100 185M1150 92L1205 170M1225 56L1205 170M985 170L1100 185M1100 185L1205 170M985 170L915 215M985 170L1050 238M1100 185L1050 238M1100 185L1180 232M1205 170L1180 232M915 215L1050 238M1050 238L1180 232" stroke="url(#ac)" stroke-width="1.4" fill="none" opacity="0.5"/><circle cx="930" cy="80" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="1030" cy="48" r="6" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="1150" cy="92" r="8" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="5s" repeatCount="indefinite"/></circle><circle cx="1225" cy="56" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="6s" repeatCount="indefinite"/></circle><circle cx="985" cy="170" r="6" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="1100" cy="185" r="8" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle><circle cx="1205" cy="170" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="5s" repeatCount="indefinite"/></circle><circle cx="915" cy="215" r="6" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="6s" repeatCount="indefinite"/></circle><circle cx="1050" cy="238" r="8" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="3s" repeatCount="indefinite"/></circle><circle cx="1180" cy="232" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
 <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-<text x="72" y="130" font-size="68" font-weight="800" fill="#f8fafc">Carlos Guzmán</text>
-<rect x="74" y="154" width="120" height="5" rx="2" fill="url(#ac)"/>
-<text x="72" y="212" font-size="30" font-weight="600" fill="#e2e8f0">Security &amp; infrastructure engineering</text>
-<text x="72" y="258" font-size="21" fill="#94a3b8">SIEM / XDR · Firewalls · Vulnerability scanning · Proxmox · Linux</text>
+<text x="72" y="72" font-size="18" letter-spacing="5" fill="#22d3ee" font-weight="600">BUILD · DEFEND · OPERATE</text>
+<text x="68" y="152" font-size="76" font-weight="800" fill="#f8fafc">Carlos Guzmán</text>
+<rect x="72" y="176" width="150" height="6" rx="3" fill="url(#ac)"/>
+<text x="72" y="228" font-size="31" font-weight="600" fill="#e2e8f0">Security &amp; infrastructure engineering</text>
+<rect x="72" y="268" width="128" height="38" rx="19" fill="#0f2a3f" stroke="#22d3ee" stroke-opacity="0.45"/><text x="136.0" y="293" font-size="17" fill="#cbeefa" text-anchor="middle">SIEM / XDR</text><rect x="212" y="268" width="112" height="38" rx="19" fill="#0f2a3f" stroke="#22d3ee" stroke-opacity="0.45"/><text x="268.0" y="293" font-size="17" fill="#cbeefa" text-anchor="middle">Firewalls</text><rect x="336" y="268" width="212" height="38" rx="19" fill="#0f2a3f" stroke="#22d3ee" stroke-opacity="0.45"/><text x="442.0" y="293" font-size="17" fill="#cbeefa" text-anchor="middle">Vulnerability scanning</text><rect x="560" y="268" width="106" height="38" rx="19" fill="#0f2a3f" stroke="#22d3ee" stroke-opacity="0.45"/><text x="613.0" y="293" font-size="17" fill="#cbeefa" text-anchor="middle">Proxmox</text><rect x="678" y="268" width="84" height="38" rx="19" fill="#0f2a3f" stroke="#22d3ee" stroke-opacity="0.45"/><text x="720.0" y="293" font-size="17" fill="#cbeefa" text-anchor="middle">Linux</text><rect x="774" y="268" width="122" height="38" rx="19" fill="#0f2a3f" stroke="#22d3ee" stroke-opacity="0.45"/><text x="835.0" y="293" font-size="17" fill="#cbeefa" text-anchor="middle">Go + React</text>
 </g></svg>
